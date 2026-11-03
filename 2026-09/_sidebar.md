@@ -5,28 +5,68 @@
 <details class="tds-week">
 <summary>Week 0: Bridge Course</summary>
 
-- [Overview](bridge-course/README.md)
+- [Module 1: Linux setup & CLI](bridge-course/01-linux-and-cli.md)
+- [Module 2: Python & uv](bridge-course/02-python-and-uv.md)
+- [Module 3: HTTP & Chrome DevTools](bridge-course/03-http-and-devtools.md)
+- [Module 4: Git & GitHub](bridge-course/04-git-and-github.md)
 
 </details>
 
 <details class="tds-week">
-<summary>Week 1</summary>
+<summary>Week 1: Dev Environment & Tooling</summary>
 
-- [Overview](week-1/README.md)
+- [VS Code — Basics](week-1/01-vscode-1-basics.md)
+- [VS Code — Advanced](week-1/01-vscode-2-advanced.md)
+- [UV — Basics](week-1/02-uv-1-basics.md)
+- [UV — Advanced](week-1/02-uv-2-advanced.md)
+- [Bash Scripting](week-1/03-bash-scripting.md)
+- [Git & GitHub](week-1/04-git-github.md)
+- [SQLite](week-1/05-sqlite.md)
+- [HTTP Clients](week-1/06-http-clients.md)
+- [Requestly](week-1/07-requestly.md)
+- [Data Formats](week-1/08-data-formats.md)
+- [GitHub Pages](week-1/09-github-pages.md)
+- [LaTeX](week-1/10-latex.md)
 
 </details>
 
 <details class="tds-week">
-<summary>Week 2</summary>
+<summary>Week 2: Deployment & API Engineering</summary>
 
-- [Overview](week-2/README.md)
+- [FastAPI Fundamentals](week-2/01-fastapi.md)
+- [CORS & Middleware](week-2/02-cors-middleware.md)
+- [Google OAuth 2.0](week-2/03-google-oauth.md)
+- [Config Management](week-2/05-config-management.md)
+- [Docker & Compose](week-2/06-docker-compose.md)
+- [Deployment Platforms](week-2/07-deployment-platforms.md)
+- [Logging & Testing](week-2/08-logging-testing.md)
+- [Observability](week-2/09-observability.md)
+- [Cloudflare Tunnels](week-2/10-cloudflare-tunnels.md)
+- [Local LLMs — Basics](week-2/11-local-llms-1-basics.md)
+- [Local LLMs — LM Studio & Ollama](week-2/11-local-llms-2-lmstudio-ollama.md)
+- [Local LLMs — llama.cpp & vLLM](week-2/11-local-llms-3-llamacpp-vllm.md)
+- [Local LLMs — MLX Labs](week-2/11-local-llms-4-mlx-labs.md)
 
 </details>
 
 <details class="tds-week">
-<summary>Week 3</summary>
+<summary>Week 3: LLMs & AI Agents</summary>
 
-- [Overview](week-3/README.md)
+- [WebMCP](week-3/webmcp.md)
+- [LLM & Agent Costs](week-3/llm-agent-costs.md)
+- [Prompting — Foundations](week-3/01-prompt-engineering-1-foundations.md)
+- [Prompting — Reliability](week-3/01-prompt-engineering-2-reliable-reasoning-output-control.md)
+- [Prompting — Applications](week-3/01-prompt-engineering-3-prompted-applications-production-practice.md)
+- [LLM Architecture Survey](week-3/llm-architecture-survey.md)
+- [Context Engineering](week-3/context-engineering.md)
+- [Pydantic & Structured Output](week-3/structured-output.md)
+- [Multimodal Inputs](week-3/multimodal-inputs.md)
+- [Prompt Caching](week-3/prompt-caching.md)
+- [Vector Embeddings](week-3/vector-embeddings.md)
+- [Similarity Search](week-3/similarity-search.md)
+- [LLM CLI Tools](week-3/llm-cli-tools.md)
+- [AI Coding Assistants](week-3/ai-coding-assistants.md)
+- [LangSmith & LiteLLM](week-3/langsmith-litellm.md)
 
 </details>
 

@@ -10,6 +10,8 @@
 
 **AI will evaluate you**. Since results vary each run, learn to answer them _robustly_. LLM decisions are **final**.
 
+**[TDS Guidebook for AI](guidebook.md):** Give this compact course context to your AI assistant when asking for help. Current assessment instructions and official announcements take precedence.
+
 <div class="tds-figures">
 <figure>
 <img src="../images/thats-what-ai-said.webp" alt="Teacher: No idea. That's what AI said!">
@@ -125,10 +127,10 @@ These dates are **tentative** and may change. Check this page for updates. All d
 | -------------------------------------------------------- | -------------- | -----: | ------------------- | ------------------- |
 | Graded Assignment (GA)                                   | Best 7 of 9    |    20% |                     |                     |
 | [Bootcamp][GA0]                                          | [**GA0**][GA0] |      — | Wed 16 Sep          | Sun 11 Oct          |
-| Week-1                                                   | **GA1**        |      — | Wed 30 Sep          | Sun 11 Oct          |
-| Week-2                                                   | **GA2**        |      — | Wed 07 Oct          | Sun 18 Oct          |
-| Project 1                                                | **P1**         |    20% | Fri 09 Oct          | Mon 09 Nov          |
-| Week-3                                                   | **GA3**        |      — | Wed 14 Oct          | Sun 25 Oct          |
+| Week-1                                                   | [**GA1**][GA1] |      — | Wed 07 Oct          | Sun 18 Oct          |
+| Week-2                                                   | [**GA2**][GA2] |      — | Wed 07 Oct          | Sun 18 Oct          |
+| Project 1                                                | [**P1**][P1]   |    20% | Sat 17 Oct          | Mon 17 Nov          |
+| Week-3                                                   | [**GA3**][GA3] |      — | Wed 21 Oct          | Sat 31 Oct          |
 | Week-4                                                   | **GA4**        |      — | Wed 21 Oct          | Sun 08 Nov          |
 | Week-5                                                   | **GA5**        |      — | Wed 04 Nov          | Wed 18 Nov          |
 | Project 2                                                | **P2**         |    20% | Fri 06 Nov          | Sun 13 Dec          |
@@ -139,6 +141,10 @@ These dates are **tentative** and may change. Check this page for updates. All d
 | Final end-term (in-person)                               | **F**          |    20% | Sun 10 Jan 2027     | Sun 10 Jan 2027     |
 
 [GA0]: https://exam.sanand.workers.dev/tds-2026-09-ga0
+[GA1]: https://exam.sanand.workers.dev/tds-2026-09-ga1
+[GA2]: https://exam.sanand.workers.dev/tds-2026-09-ga2
+[GA3]: https://exam.sanand.workers.dev/tds-2026-09-ga3
+[P1]:https://exam.sanand.workers.dev/tds-2026-09-p1
 [hard]: https://discourse.onlinedegree.iitm.ac.in/t/roe-prep-discussion-thread-tds-may-2025/181581/25
 [roe-2026-01]: https://exam.sanand.workers.dev/tds-2026-01-roe
 
@@ -162,7 +168,7 @@ These dates are **tentative** and may change. Check this page for updates. All d
 | Role               | Name                                                                               | Email                                                                   | Discourse                                                                         |
 | ------------------ | ---------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | Faculty            | [Anand S](https://www.linkedin.com/in/sanand0/)                                    | [root.node@gmail.com](mailto:root.node@gmail.com)                       | [@s.anand](https://discourse.onlinedegree.iitm.ac.in/u/s.anand)                   |
-| Instructor         | [Carlton D'Silva](https://www.linkedin.com/in/carlton-d-silva-13770b35a)           | [22f3001919@ds.study.iitm.ac.in](mailto:22f3001919@ds.study.iitm.ac.in) | [@carlton](https://discourse.onlinedegree.iitm.ac.in/u/carlton)                   |
+| Instructor         | [Carlton D'Silva](https://www.linkedin.com/in/carlton-d-silva-13770b35a)           | [carlton@study.iitm.ac.in](mailto:carlton@study.iitm.ac.in) | [@carlton.a.d](https://discourse.onlinedegree.iitm.ac.in/u/carlton.a.d)                   |
 | Instructor         | [Prasanna S](https://www.linkedin.com/in/prasanna-sugumaran-ab980222/)             | [prasanna@study.iitm.ac.in](mailto:prasanna@study.iitm.ac.in)           | [@iamprasna](https://discourse.onlinedegree.iitm.ac.in/u/iamprasna)               |
 | Teaching Assistant | [Hritik Roshan Maurya](https://www.linkedin.com/in/hritik-roshan-maurya-28446411a) | [22f3002460@ds.study.iitm.ac.in](mailto:22f3002460@ds.study.iitm.ac.in) | [@HritikRoshan_HRM](https://discourse.onlinedegree.iitm.ac.in/u/hritikroshan_hrm) |
 | Teaching Assistant | [Mayank Poddar](https://www.linkedin.com/in/mynkpdr)                               | [23f3004197@ds.study.iitm.ac.in](mailto:23f3004197@ds.study.iitm.ac.in) | [@23f3004197](https://discourse.onlinedegree.iitm.ac.in/u/23f3004197)             |
