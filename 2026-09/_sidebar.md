@@ -71,9 +71,22 @@
 </details>
 
 <details class="tds-week">
-<summary>Week 4</summary>
+<summary>Week 4: RAG & Hybrid RAG</summary>
 
-- [Overview](week-4/README.md)
+- [Vector Databases](week-4/vector-databases.md)
+- [Chunking Strategies](week-4/chunking-strategies.md)
+- [Late Chunking](week-4/late-chunking.md)
+- [Contextual Retrieval](week-4/contextual-retrieval.md)
+- [Hybrid Search](week-4/hybrid-search.md)
+- [Reranking](week-4/reranking.md)
+- [Query Augmentation](week-4/query-augmentation.md)
+- [Semantic Caching](week-4/semantic-caching.md)
+- [Multimodal Embeddings](week-4/multimodal-embeddings.md)
+- [GraphRAG](week-4/graphrag.md)
+- [Corrective & Agentic RAG](week-4/corrective-rag.md)
+- [LLM Grounding & Citations](week-4/llm-grounding.md)
+- [RAGAS Evaluation](week-4/ragas-evaluation.md)
+- [Production RAG: What LLMs Can't Do](week-4/production-rag-failures.md)
 
 </details>
 
@@ -84,31 +97,79 @@
 </div>
 
 <details class="tds-week">
-<summary>Week 5</summary>
+<summary>Week 5: Agentic AI</summary>
 
-- [Overview](week-5/README.md)
+- [Agent Fundamentals](week-5/agent-fundamentals.md)
+- [Tool / Function Calling](week-5/tool-calling.md)
+- [Loop Engineering](week-5/loop-engineering.md)
+- [Model Context Protocol (MCP)](week-5/mcp.md)
+- [Agent Memory Systems](week-5/agent-memory-systems.md)
+- [Multi-Agent Systems](week-5/multi-agent-systems.md)
+- [Specialized Agents](week-5/specialized-agents.md)
+- [Async & Parallelism](week-5/async-parallelism.md)
+- [Sandboxing Agent Code](week-5/sandboxing.md)
+- [Agent Evaluation & Benchmarking](week-5/agent-evaluation-benchmarking.md)
+- [Why Production Agents Fail](week-5/agent-failure-modes.md)
+- [Deterministic State Machines](week-5/state-machines-hybrid-agents.md)
 
 </details>
 
 <details class="tds-week">
-<summary>Week 6</summary>
+<summary>Week 6: Agentic Organization</summary>
 
-- [Overview](week-6/README.md)
+- [Agentic Organization](week-6/agentic-organization.md)
+- [Delegating to One Agent](week-6/delegating-to-agents.md)
+- [Agent Loops: Ralph](week-6/agent-loops.md)
+- [Self-Improving Loops](week-6/self-improving-loops.md)
+- [Sub-Agents](week-6/sub-agents.md)
+- [Agent Teams & Swarms](week-6/agent-swarms.md)
+- [Shared Memory & Coordination](week-6/swarm-memory.md)
 
 </details>
 
 <details class="tds-week">
-<summary>Week 7</summary>
+<summary>Week 7: Security, from the Web Up</summary>
 
 - [Overview](week-7/README.md)
+- [Rules of Engagement](week-7/00-rules-of-engagement.md)
+- [Lab Setup](week-7/01-lab-setup.md)
+- [OWASP Top 10 (2025)](week-7/02-owasp-top-10-2025.md)
+- [Injection & XSS](week-7/03-injection-and-xss.md)
+- [Access Control, IDOR, SSRF, CSRF](week-7/04-access-control-idor-ssrf-csrf.md)
+- [Authentication, Sessions & JWT](week-7/05-authentication-sessions-jwt.md)
+- [Cryptography & TLS](week-7/06-cryptography-and-tls.md)
+- [Secrets Management](week-7/07-secrets-management.md)
+- [Dependency Security & SBOMs](week-7/08-dependency-security-sbom.md)
+- [Bug Bounties](week-7/09-bug-bounty.md)
+- [Privacy Basics](week-7/10-privacy-basics.md)
 
+<div class="tds-link">
+
+[Lab 1: Web bugs on Juice Shop](labs/week-7/01-web-bugs-juice-shop.md)
+[Lab 2: Authentication & cryptography](labs/week-7/02-auth-and-crypto.md)
+[Lab 3: Secrets & supply chain](labs/week-7/03-secrets-and-supply-chain.md)
+[Lab 4: Write a bug report](labs/week-7/04-write-a-bug-report.md)
+
+</div>
 </details>
 
 <details class="tds-week">
-<summary>Week 8</summary>
+<summary>Week 8: AI Security & Agent Engineering</summary>
 
 - [Overview](week-8/README.md)
+- [Prompt Injection & the Lethal Trifecta](week-8/01-prompt-injection-and-lethal-trifecta.md)
+- [MCP & Tool Security](week-8/02-mcp-and-tool-security.md)
+- [Agent Standards: Skills, MCP & A2A](week-8/03-agent-standards.md)
+- [Tracing & Evals](week-8/04-tracing-and-evals.md)
+- [Long-Horizon Agents](week-8/05-long-horizon-agents.md)
+- [Watch List](week-8/06-watch-list.md)
 
+<div class="tds-link">
+
+[Lab 1: Attack a vulnerable agent](labs/week-8/01-attack-a-vulnerable-agent.md)
+[Lab 2: Break it, then trace it](labs/week-8/02-break-it-then-trace-it.md)
+
+</div>
 </details>
 
 <div class="tds-link">

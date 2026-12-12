@@ -130,26 +130,33 @@ These dates are **tentative** and may change. Check this page for updates. All d
 | Week-1                                                   | [**GA1**][GA1] |      — | Wed 07 Oct          | Sun 18 Oct          |
 | Week-2                                                   | [**GA2**][GA2] |      — | Wed 07 Oct          | Sun 18 Oct          |
 | Project 1                                                | [**P1**][P1]   |    20% | Sat 17 Oct          | Mon 17 Nov          |
-| Week-3                                                   | [**GA3**][GA3] |      — | Wed 21 Oct          | Sat 31 Oct          |
-| Week-4                                                   | **GA4**        |      — | Wed 21 Oct          | Sun 08 Nov          |
-| Week-5                                                   | **GA5**        |      — | Wed 04 Nov          | Wed 18 Nov          |
-| Project 2                                                | **P2**         |    20% | Fri 06 Nov          | Sun 13 Dec          |
-| Week-6                                                   | **GA6**        |      — | Wed 11 Nov          | Mon 23 Nov          |
-| Week-7                                                   | **GA7**        |      — | Wed 18 Nov          | Mon 30 Nov          |
-| Week-8                                                   | **GA8**        |      — | Wed 25 Nov          | Mon 07 Dec          |
-| Remote Online Exam                                       | **ROE**        |    20% | Sun 29 Nov, 1:00 PM | Sun 29 Nov, 1:45 PM |
+| Week-3                                                   | [**GA3**][GA3] |      — | Wed 21 Oct          | Sat 31 Oct, 11:59 PM |
+| Week-4                                                   | [**GA4**][GA4] |      — | Wed 04 Nov          | Sun 15 Nov, 11:59 PM |
+| Week-5                                                   | [**GA5**][GA5] |      — | Mon 16 Nov          | Fri 27 Nov, 11:59 PM |
+| Project 2                                                | [**P2**][P2]   |    20% | Wed 02 Dec          | Mon 21 Dec          |
+| Week-6                                                   | [**GA6**][GA6] |      — | Wed 09 Dec          | Mon 21 Dec          |
+| Week-7                                                   | **GA7**        |      — | Wed 09 Dec          | Mon 21 Dec          |
+| Week-8                                                   | **GA8**        |      — |                     | Mon 28 Dec          |
+| Remote Online Exam                                       | [**ROE**][RO1]<br>[ROE practice][Roe Practice] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
 | Final end-term (in-person)                               | **F**          |    20% | Sun 10 Jan 2027     | Sun 10 Jan 2027     |
 
 [GA0]: https://exam.sanand.workers.dev/tds-2026-09-ga0
 [GA1]: https://exam.sanand.workers.dev/tds-2026-09-ga1
 [GA2]: https://exam.sanand.workers.dev/tds-2026-09-ga2
 [GA3]: https://exam.sanand.workers.dev/tds-2026-09-ga3
-[P1]:https://exam.sanand.workers.dev/tds-2026-09-p1
+[GA4]: https://exam.sanand.workers.dev/tds-2026-09-ga4
+[GA5]: https://exam.sanand.workers.dev/tds-2026-09-ga5
+[GA6]: https://exam.sanand.workers.dev/tds-2026-09-ga6
+[P1]: https://exam.sanand.workers.dev/tds-2026-09-p1
+[P2]: https://t.me/tdsiitmbot
+[RO1]: https://exam.sanand.workers.dev/tds-2026-09-roe
 [hard]: https://discourse.onlinedegree.iitm.ac.in/t/roe-prep-discussion-thread-tds-may-2025/181581/25
 [roe-2026-01]: https://exam.sanand.workers.dev/tds-2026-01-roe
+[Roe Practice]: https://exam.sanand.workers.dev/tds-2026-09-roe-practice
 
 **Notes**
 
+- **ROE (Sun 29 Nov)**: open the [ROE][RO1] and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:15 PM IST. You get 45 minutes from when _you_ enter (enter at 1:14 PM and you play until 1:59 PM), plus any time you earn in the maze. Save your result on the exam page by 2:00 PM. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
 - **We may post bonus activities on Discourse**. See [previous bonus activities](https://discourse.onlinedegree.iitm.ac.in/tags/c/courses/tds-kb/34/bonus-marks)
 
 ## Resources
